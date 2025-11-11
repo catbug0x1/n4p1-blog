@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>N4P1 Blog</title><link>n4p1.online/</link><description>Recent content on N4P1 Blog</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 10 Nov 2025 10:00:00 +0200</lastBuildDate><atom:link href="n4p1.online/index.xml" rel="self" type="application/rss+xml"/><item><title>About Me</title><link>n4p1.online/about/</link><pubDate>Mon, 10 Nov 2025 10:00:00 +0200</pubDate><guid>n4p1.online/about/</guid><description>&lt;h1 id="about-me"&gt;About Me&lt;/h1&gt;
+&lt;p&gt;Hi, I’m &lt;strong&gt;N4P1&lt;/strong&gt; — a cybersecurity researcher and CTF player.&lt;br&gt;
+I enjoy solving challenges in &lt;strong&gt;OSINT, reverse engineering, cryptography, and forensics&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;This blog documents my learning journey, challenge write-ups, and research findings from various CTFs like &lt;strong&gt;CyCTF&lt;/strong&gt;, &lt;strong&gt;HackTheBox&lt;/strong&gt;, and &lt;strong&gt;TryHackMe&lt;/strong&gt;.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id="interests"&gt;Interests&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;OSINT investigations and digital forensics&lt;/li&gt;
+&lt;li&gt;Reverse engineering and binary exploitation&lt;/li&gt;
+&lt;li&gt;Python scripting for CTF automation&lt;/li&gt;
+&lt;li&gt;Ethical hacking and cybersecurity research&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="tools-i-use"&gt;Tools I Use&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Kali Linux / Arch Linux&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Burp Suite, Wireshark, IDA, Ghidra&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pwntools, Scapy, and custom Python tools&lt;/strong&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h2 id="contact"&gt;Contact&lt;/h2&gt;
+&lt;p&gt;You can reach me via:&lt;/p&gt;</description></item><item><title>CyCTF 2025 — Doge (MISC / OSINT) Writeup</title><link>n4p1.online/ctf/cyctf2025-misc-writeup/</link><pubDate>Mon, 10 Nov 2025 10:00:00 +0200</pubDate><guid>n4p1.online/ctf/cyctf2025-misc-writeup/</guid><description>&lt;h1 id="challenge-doge"&gt;Challenge: &lt;a href="https://cyctf.ctfd.io/challenges#Doge-38"&gt;Doge&lt;/a&gt;&lt;/h1&gt;
+&lt;p&gt;&lt;strong&gt;Competition:&lt;/strong&gt; CyCTF 2025&lt;br&gt;
+&lt;strong&gt;Category:&lt;/strong&gt; MISC / OSINT&lt;br&gt;
+&lt;strong&gt;Objective:&lt;/strong&gt; Identify the dog owner’s real name and the name of the sitter the dog enjoyed spending time with.&lt;/p&gt;</description></item></channel></rss>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CTF on N4P1 Blog</title>
+    <link>http://localhost:1313/categories/ctf/</link>
+    <description>Recent content in CTF on N4P1 Blog</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 10 Nov 2025 10:00:00 +0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/ctf/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CyCTF 2025 — Misc Challenge Writeup</title>
+      <link>http://localhost:1313/ctf/cyctf2025-misc-writeup/</link>
+      <pubDate>Mon, 10 Nov 2025 10:00:00 +0200</pubDate>
+      <guid>http://localhost:1313/ctf/cyctf2025-misc-writeup/</guid>
+      <description>&lt;h2 id=&#34;challenge-overview&#34;&gt;Challenge Overview&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Challenge:&lt;/strong&gt; Doge&lt;br&gt;&#xA;&lt;strong&gt;Competition:&lt;/strong&gt; CyCTF 2025&lt;br&gt;&#xA;&lt;strong&gt;Category:&lt;/strong&gt; Misc / OSINT&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
